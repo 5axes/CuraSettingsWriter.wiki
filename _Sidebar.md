@@ -1,1 +1,1 @@
-Export
+[Cura settings export](https://github.com/5axes/CuraSettingsWriter/wiki#html-cura-settings)
