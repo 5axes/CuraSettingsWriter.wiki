@@ -5,4 +5,7 @@ It creates an extra menu option under File -> "Save Project..." that allows you 
 
 ![Menu](https://github.com/5axes/CuraSettingsWriter/blob/master/help/menu.jpg)
 
-See the [example_output.html](https://github.com/5axes/CuraSettingsWriter/blob/master/help/example_output.html) file for a preview of what you get on output.
+Hereafter a sample screenshot of what you get as result.
+
+![example_output.html](https://github.com/5axes/CuraSettingsWriter/blob/master/help/rapport.jpg)
+
